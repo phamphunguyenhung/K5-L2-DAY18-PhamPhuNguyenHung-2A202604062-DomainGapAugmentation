@@ -1,0 +1,10 @@
+{
+  "note": "Từ exp1_mix200, giữ nguyên 30 ảnh thật và 200 synth nhưng loại 217 ảnh n_car=0 (bus-clipping) qua synth_exclude.txt để đo tác động của chọn lọc synthetic.",
+  "real": 1,
+  "synth": {"count": 200, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

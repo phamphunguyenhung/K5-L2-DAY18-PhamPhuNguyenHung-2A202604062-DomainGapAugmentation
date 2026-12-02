@@ -1,0 +1,81 @@
+{
+  "name": "exp4_mix200_mosaic",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ exp1_mix200, thử Mosaic=0.5 (augmentation nâng cao) để giúp model học đa tỷ lệ và bố cục vật thể nhỏ hoặc bị che.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "mosaic": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 133,
+  "labels": "4430e03f2cac",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 31,
+        "tp": 7,
+        "fp": 3,
+        "ap50": 50.5,
+        "recall": 22.6,
+        "precision": 70.0
+      },
+      "car": {
+        "support": 109,
+        "tp": 65,
+        "fp": 18,
+        "ap50": 68.6,
+        "recall": 59.6,
+        "precision": 78.3
+      },
+      "all": {
+        "support": 140,
+        "tp": 72,
+        "fp": 21,
+        "ap50": 59.5,
+        "recall": 51.4,
+        "precision": 77.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

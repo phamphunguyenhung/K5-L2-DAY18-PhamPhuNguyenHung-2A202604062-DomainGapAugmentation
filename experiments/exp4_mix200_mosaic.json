@@ -1,0 +1,10 @@
+{
+  "note": "Từ exp1_mix200, thử Mosaic=0.5 (augmentation nâng cao) để giúp model học đa tỷ lệ và bố cục vật thể nhỏ hoặc bị che.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"mosaic": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

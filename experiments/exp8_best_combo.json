@@ -1,0 +1,10 @@
+{
+  "note": "Kết hợp lọc synthetic, real=3, fliplr=0.5 cùng scale=0.3 và hsv_s/hsv_v=0.4 ở imgsz=640 và 800 iterations để phát hiện vật nhỏ tốt hơn.",
+  "real": 3,
+  "synth": {"count": 200, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5, "scale": 0.3, "hsv_s": 0.4, "hsv_v": 0.4},
+  "offline": {},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 10
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Từ exp1_mix200, áp dụng FDA style adaptation lên ảnh synthetic (tham chiếu từ real_train) để giảm chênh lệch màu sắc và ánh sáng.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {"copies": 1, "apply_to": "synth", "style": "fda"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

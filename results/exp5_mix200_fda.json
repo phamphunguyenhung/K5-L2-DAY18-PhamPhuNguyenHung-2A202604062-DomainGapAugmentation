@@ -1,0 +1,83 @@
+{
+  "name": "exp5_mix200_fda",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ exp1_mix200, áp dụng FDA style adaptation lên ảnh synthetic (tham chiếu từ real_train) để giảm chênh lệch màu sắc và ánh sáng.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {},
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 200
+  },
+  "device": "0",
+  "train_seconds": 131,
+  "labels": "4430e03f2cac",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 31,
+        "tp": 10,
+        "fp": 1,
+        "ap50": 52.2,
+        "recall": 32.3,
+        "precision": 90.9
+      },
+      "car": {
+        "support": 109,
+        "tp": 61,
+        "fp": 19,
+        "ap50": 65.8,
+        "recall": 56.0,
+        "precision": 76.2
+      },
+      "all": {
+        "support": 140,
+        "tp": 71,
+        "fp": 20,
+        "ap50": 59.0,
+        "recall": 50.7,
+        "precision": 78.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

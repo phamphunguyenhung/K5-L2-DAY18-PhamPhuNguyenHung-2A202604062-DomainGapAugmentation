@@ -1,0 +1,10 @@
+{
+  "note": "Kết hợp ảnh synthetic đã lọc (synth_exclude.txt), tăng lặp ảnh thật real=3 (90 lượt thật) và lật ngang fliplr=0.5.",
+  "real": 3,
+  "synth": {"count": 200, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

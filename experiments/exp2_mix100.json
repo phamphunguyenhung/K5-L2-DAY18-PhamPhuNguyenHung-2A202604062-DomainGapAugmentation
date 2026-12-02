@@ -1,0 +1,10 @@
+{
+  "note": "Giảm lượng ảnh synthetic từ 200 xuống 100 (real=1) để tăng tỉ lệ ảnh thật, kiểm tra xem giảm nhiễu domain có cải thiện AP50 không.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
